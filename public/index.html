@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>VibeCoding Monitor</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="status-rail" id="statusRail">
+        <div class="status-dot"></div>
+        <div>
+          <div class="eyebrow" id="toolName">Codex</div>
+          <h1 id="statusTitle">连接中</h1>
+          <p id="statusDetail">正在读取本机状态。</p>
+        </div>
+        <div class="status-badge" id="statusBadge">--</div>
+      </section>
+
+      <section class="quick-actions">
+        <button data-status="auto">Auto</button>
+        <button data-status="running">Running</button>
+        <button data-status="needs_approval">Approval</button>
+        <button data-status="completed">Done</button>
+        <button data-status="blocked">Problem</button>
+      </section>
+
+      <section class="metrics">
+        <article class="metric">
+          <span>CPU</span>
+          <strong id="cpuUsage">--%</strong>
+          <div class="bar"><i id="cpuBar"></i></div>
+        </article>
+        <article class="metric">
+          <span>内存</span>
+          <strong id="memUsage">--%</strong>
+          <div class="bar"><i id="memBar"></i></div>
+        </article>
+        <article class="metric">
+          <span>运行时间</span>
+          <strong id="uptime">--</strong>
+          <small id="hostName">--</small>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel">
+          <header>
+            <h2>磁盘</h2>
+            <span id="diskSummary">--</span>
+          </header>
+          <div id="disks" class="list"></div>
+        </article>
+
+        <article class="panel">
+          <header>
+            <h2>电脑</h2>
+            <span id="battery">--</span>
+          </header>
+          <div class="specs">
+            <div><span>系统</span><b id="platform">--</b></div>
+            <div><span>CPU</span><b id="cpuModel">--</b></div>
+            <div><span>网络</span><b id="network">--</b></div>
+          </div>
+        </article>
+
+        <article class="panel wide">
+          <header>
+            <h2>高负载进程</h2>
+            <span id="updatedAt">--</span>
+          </header>
+          <div id="processes" class="processes"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

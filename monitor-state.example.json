@@ -1,0 +1,11 @@
+{
+  "vibe": {
+    "tool": "Codex",
+    "status": "auto",
+    "title": "Auto",
+    "detail": "Codex activity is detected automatically when possible."
+  },
+  "queue": [],
+  "notes": []
+}
+

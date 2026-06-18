@@ -1,0 +1,29 @@
+{
+  "name": "vibecoding-monitor",
+  "version": "0.1.0",
+  "description": "A USB-friendly Android monitor bar for VibeCoding/Codex status and Windows system telemetry.",
+  "homepage": "https://github.com/AHui-Lab/VibeCoding-Monitor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AHui-Lab/VibeCoding-Monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AHui-Lab/VibeCoding-Monitor/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "vibe-coding",
+    "android",
+    "adb",
+    "system-monitor"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --check server.js && node --check public/app.js && python -m py_compile scripts/read-codex-rollout.py scripts/read-codex-signals.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

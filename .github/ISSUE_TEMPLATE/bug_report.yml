@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a monitor, Codex detection, or USB connection problem
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows, Node.js, Android, and ADB versions
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove device IDs, usernames, tokens, and Codex conversation content.
+
